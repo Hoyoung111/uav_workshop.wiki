@@ -12,7 +12,7 @@ An unmanned aerial vehicle (UAV), commonly known as a drone, is an aircraft that
 
 ## 3. What are some of the key topics covered on the FAA drone certification test?
 
-*Key Topics:* 
+**Key Topics:** 
 FAA Drone Laws, National Airspace Systems(NAS), Reading Sectional Charts, Airport Operations, Weather & Micrometeorology, Flying a Drone at Night, UAS Loading and Performance, Emergency Procedures, Crew Resource Management, Radio Communications, Effect of Drugs & Alcohol, Aeronautical Decison-Making
 
 
